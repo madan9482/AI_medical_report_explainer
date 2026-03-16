@@ -1,0 +1,127 @@
+{
+  "feedback_entries": [
+    {
+      "id": 1,
+      "timestamp": "2025-07-27T00:48:21.722185",
+      "feedback_type": "summary",
+      "rating": "thumbs_up",
+      "query": "Summary at 8th-grade level",
+      "response": "This medical report is about Mr. Tan Ah Kow, a 55-year-old man with several serious health problems.\n\n**1. Main Medical Issues:** Mr. Tan has dementia (a condition causing loss of memory and thinking skills), the effects of several strokes (damage to the brain from blocked blood vessels), heart problems (cardiomyopathy and heart failure), and kidney disease (chronic renal disease).  He also has high blood pressure (hypertension) and high cholesterol (hyperlipidemia).  Because of his dementia, he needs help with basic daily tasks like bathing and using the toilet.\n\n**2. Tests and Examinations:**  Dr. Tan Ah Moi, Mr. Tan's doctor since 2010, conducted a mental state examination on June 20, 2015. This involved observing Mr. Tan's behavior, asking him questions about his personal information, current events, and simple arithmetic, and assessing his ability to understand and respond to information.  The report also mentions past CT and MRI brain scans (imaging tests of the brain) done after his strokes in 2005 and 2010.\n\n**3. Findings:** The examination showed that Mr. Tan's dementia and strokes have significantly affected his cognitive abilities (thinking and memory). He had trouble remembering basic information like his age, address, and the current date. He struggled with simple math problems and couldn't recognize common coins and bills. He also showed difficulty understanding and retaining information, even when it was explained to him.  His son, Mr. Tan Ah Beng, confirmed that Mr. Tan needs significant assistance with daily living.\n\n**4. Treatment Plan:** The report doesn't detail a specific treatment plan beyond ongoing monitoring.  The doctor notes that Mr. Tan's dementia is unlikely to improve and will probably worsen over time, as there's no cure for his type of dementia.  The main focus seems to be on assessing his mental capacity to make decisions about his personal care and finances. The doctor concludes that Mr. Tan lacks the mental capacity to manage his personal welfare or his property and financial affairs.\n",
+      "comments": "",
+      "session_id": "f4c12896-a517-464b-ae7e-b08fbb44c0e1"
+    },
+    {
+      "id": 2,
+      "timestamp": "2025-07-27T00:50:31.585550",
+      "feedback_type": "summary",
+      "rating": "thumbs_up",
+      "query": "Summary at 8th-grade level",
+      "response": "Summary of John Doe's Medical Report:\n\nJohn Doe, a 45-year-old man with high blood pressure (hypertension) and type 2 diabetes, came to the emergency room because of sudden chest pain and shortness of breath.  The pain felt like pressure or squeezing in his chest (substernal) and spread to his left arm. He was also sweating (diaphoresis), nauseous, and slightly short of breath (dyspnea).\n\n**Main Medical Issues:** Doctors are concerned that John Doe might be having a heart problem called acute coronary syndrome (ACS), which means his heart might not be getting enough blood.  His high blood pressure and diabetes also need to be managed.\n\n**Tests and Examinations:** To figure out what's wrong, the doctors ordered an electrocardiogram (ECG – a test that checks the heart's electrical activity), blood tests to check for heart damage (cardiac enzymes), and a chest X-ray (an image of the lungs and heart).\n\n**Findings:**  John Doe's vital signs (blood pressure, heart rate, breathing rate, oxygen level) showed some abnormalities. His blood pressure was high, and he had crackles in his lungs (sounds heard with a stethoscope that suggest fluid in the lungs).\n\n**Treatment Plan:**  The main focus is to find out if John Doe is having a heart attack.  He was given aspirin to help prevent blood clots. His existing medications for high blood pressure (lisinopril) and diabetes (metformin) will continue.  His blood sugar levels will be monitored.\n",
+      "comments": "",
+      "session_id": "f4c12896-a517-464b-ae7e-b08fbb44c0e1"
+    },
+    {
+      "id": 3,
+      "timestamp": "2025-07-27T01:08:19.023673",
+      "feedback_type": "summary",
+      "rating": "thumbs_up",
+      "query": "Summary at 8th-grade level",
+      "response": "Summary of John Doe's Medical Report (for educational purposes only)\n\nJohn Doe, a 45-year-old man with high blood pressure (hypertension) and type 2 diabetes, came to the emergency room because of sudden chest pain and shortness of breath.  The pain felt like a crushing pressure behind his breastbone (substernal) and spread to his left arm. He was also sweating (diaphoresis), nauseous, and slightly short of breath (dyspnea).\n\n**Main Medical Issues:**\n\nDoctors think John might be having an acute coronary syndrome (ACS), which means there might be a problem with his heart's blood flow.  This is a serious condition. He also has ongoing high blood pressure and diabetes.\n\n**Tests and Examinations:**\n\nTo figure out what's wrong, the doctors ordered:\n\n* **ECG (electrocardiogram):** A test that checks the heart's electrical activity.\n* **Cardiac enzymes:** Blood tests to see if there's damage to the heart muscle.\n* **Chest X-ray:** A picture of the lungs and heart to check for problems.\n\nThe doctor also listened to his heart and lungs and checked his blood pressure, heart rate, breathing rate, oxygen levels, and temperature.  His lungs showed some crackling sounds (crackles), which might indicate fluid.\n\n**Findings:**\n\nJohn's vital signs showed his blood pressure and heart rate were high. The crackles in his lungs suggest possible fluid build-up.  The results of the ECG, cardiac enzymes, and chest X-ray will help determine the extent of the heart problem.\n\n**Treatment Plan:**\n\n* **For the possible heart problem (ACS):**  Doctors are running tests to find out exactly what's happening.\n* **For high blood pressure:** He'll continue taking his blood pressure medicine (lisinopril).\n* **For diabetes:** His blood sugar will be monitored.\n* **New medication:** He's started taking aspirin to help prevent blood clots.\n\n\n**Important Note:** This is a simplified summary for educational purposes.  A complete understanding of Mr. Doe's condition requires a full review of his medical records by a qualified healthcare professional.\n",
+      "comments": "",
+      "session_id": "15ba9503-0f58-45bf-84e3-a041e700b1d6"
+    },
+    {
+      "id": 4,
+      "timestamp": "2026-03-15T11:43:37.820300",
+      "feedback_type": "summary",
+      "rating": "thumbs_up",
+      "query": "Summary at 8th-grade level",
+      "response": "Error: API request failed: 429 - You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash-lite\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash-lite\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash-lite\nPlease retry in 1.322053954s.",
+      "comments": "",
+      "session_id": "f9e21480-f581-442b-89c8-500577a15c37"
+    },
+    {
+      "id": 5,
+      "timestamp": "2026-03-15T11:43:40.780197",
+      "feedback_type": "summary",
+      "rating": "thumbs_down",
+      "query": "Summary at 8th-grade level",
+      "response": "Error: API request failed: 429 - You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash-lite\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash-lite\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash-lite\nPlease retry in 1.322053954s.",
+      "comments": "",
+      "session_id": "f9e21480-f581-442b-89c8-500577a15c37"
+    },
+    {
+      "id": 6,
+      "timestamp": "2026-03-15T11:43:42.604611",
+      "feedback_type": "summary",
+      "rating": "thumbs_down",
+      "query": "Summary at 8th-grade level",
+      "response": "Error: API request failed: 429 - You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash-lite\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash-lite\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash-lite\nPlease retry in 1.322053954s.",
+      "comments": "",
+      "session_id": "f9e21480-f581-442b-89c8-500577a15c37"
+    },
+    {
+      "id": 7,
+      "timestamp": "2026-03-16T12:21:17.806793",
+      "feedback_type": "summary",
+      "rating": "thumbs_up",
+      "query": "Summary at 8th-grade level",
+      "response": "Error: API request failed: HTTPSConnectionPool(host='api.groq.ai', port=443): Max retries exceeded with url: /v1/models/groq-1.0/generate (Caused by NameResolutionError(\"HTTPSConnection(host='api.groq.ai', port=443): Failed to resolve 'api.groq.ai' ([Errno 11001] getaddrinfo failed)\"))",
+      "comments": "",
+      "session_id": "d6cfeff3-6345-4bad-a467-6a9f57bd840d"
+    },
+    {
+      "id": 8,
+      "timestamp": "2026-03-16T17:03:22.048928",
+      "feedback_type": "summary",
+      "rating": "thumbs_up",
+      "query": "Summary at 8th-grade level",
+      "response": "**Summary of Priya Verma’s Medical Report**\n\n1. **Main Medical Issues:**\n   - **Prediabetes** (blood sugar levels are higher than normal but not yet diabetes).\n   - **High cholesterol and fats in the blood** (dyslipidemia).\n   - **Possible low iron** (anemia), which may cause fatigue.\n   - **Mild underactive thyroid** (subclinical hypothyroidism).\n\n2. **Tests Done:**\n   - Blood tests for sugar, cholesterol, iron, vitamins, and thyroid function.\n   - Blood pressure check.\n   - Tests for kidney and liver health.\n\n3. **Findings:**\n   - Blood sugar is slightly high (prediabetes).\n   - Cholesterol and triglycerides (blood fats) are high.\n   - Hemoglobin (iron in blood) is low, suggesting possible anemia.\n   - Thyroid hormone (TSH) is a little high, meaning the thyroid may not be working well.\n   - Vitamin D and B12 levels are low.\n\n4. **Treatment Plan:**\n   - **Medications:**\n     - Metformin (for blood sugar control).\n     - Atorvastatin (to lower cholesterol).\n     - Iron pills (to help with low iron).\n     - Vitamin D supplements.\n   - **Lifestyle Changes:**\n     - Eat healthier and exercise more.\n   - **Follow-Up:**\n     - Return in 6 weeks to check progress.\n     - If blood pressure stays high, another medicine may be added.\n     - Repeat blood tests in 8 weeks.",
+      "comments": "",
+      "session_id": "2bb244b0-57d5-428e-8c1b-8ec3dc8acea0"
+    },
+    {
+      "id": 9,
+      "timestamp": "2026-03-16T17:25:47.903841",
+      "feedback_type": "summary",
+      "rating": "thumbs_up",
+      "query": "Summary at 8th-grade level",
+      "response": "**Summary of Priya Verma’s Medical Report**\n\n**1. Main Medical Issues:**\nPriya Verma, a 42-year-old woman, has a few health concerns based on her lab tests:\n- **Low hemoglobin** (a protein in red blood cells that carries oxygen), which may mean mild anemia.\n- **High blood sugar levels**, including elevated fasting blood sugar and HbA1c (a measure of average blood sugar over time), suggesting possible prediabetes or diabetes.\n- **High cholesterol and triglycerides** (fats in the blood), which can increase the risk of heart disease.\n- **Low vitamin D and vitamin B12**, which are important for bones, energy, and overall health.\n- **Slightly high blood pressure**, which needs monitoring.\n- **Mildly high TSH** (a hormone that checks thyroid function), which might mean an underactive thyroid.\n\n**2. Tests Done:**\nThe report includes several tests:\n- **Complete Blood Count (CBC)** – Checks blood cells and hemoglobin.\n- **Blood Glucose Tests** – Measures sugar levels in the blood.\n- **Lipid Profile** – Checks cholesterol and fats in the blood.\n- **Blood Pressure** – Measures heart and blood vessel health.\n- **Vitamin and Mineral Levels** – Checks for deficiencies.\n- **Kidney and Liver Function Tests** – Ensures these organs are working well.\n- **Thyroid Function Test** – Checks thyroid hormone levels.\n\n**3. What the Findings Mean:**\n- **Anemia (low hemoglobin):** Priya may feel tired or weak because her red blood cells aren’t carrying enough oxygen.\n- **High Blood Sugar:** Her blood sugar is higher than normal, which could lead to diabetes if not managed.\n- **High Cholesterol:** This increases the risk of heart problems.\n- **Low Vitamins:** Low vitamin D and B12 can cause fatigue, weak bones, and other health issues.\n- **High Blood Pressure:** Needs attention to prevent heart or blood vessel problems.\n- **Thyroid Issue:** A slightly high TSH may mean her thyroid isn’t working as well as it should.\n\n**4. Treatment Plan (Not Mentioned in Report):**\nSince the report doesn’t include a treatment plan, Priya should follow up with her doctor, Dr. S. Kumar, who may suggest:\n- **Diet changes** (like eating more iron-rich foods for anemia or less sugar for blood sugar control).\n- **Exercise** to help lower blood pressure and cholesterol.\n- **Medications** if needed (like vitamins, blood pressure medicine, or thyroid hormone).\n- **Regular check-ups** to monitor her health.\n\nThis summary helps understand the test results, but Priya should talk to her doctor for the best advice.",
+      "comments": "",
+      "session_id": "8b830e4b-534c-4aca-8572-c3e801c9989e"
+    },
+    {
+      "id": 10,
+      "timestamp": "2026-03-16T20:25:29.961587",
+      "feedback_type": "summary",
+      "rating": "thumbs_up",
+      "query": "Summary at 8th-grade level",
+      "response": "**Summary of Priya Verma’s Medical Report**\n\n1. **Main Medical Issues:**\n   - **Prediabetes** (blood sugar is higher than normal but not yet diabetes).\n   - **High cholesterol and fats in the blood** (dyslipidemia).\n   - **Possible low iron** (anemia, which can cause tiredness).\n   - **Mild underactive thyroid** (subclinical hypothyroidism).\n\n2. **Tests Done:**\n   - Blood tests for sugar, cholesterol, iron, vitamins, and thyroid function.\n   - Blood pressure check.\n   - Tests for kidney and liver health.\n\n3. **Findings:**\n   - Blood sugar is high but not yet diabetes (HbA1c 6.2%).\n   - Cholesterol and triglycerides (a type of fat in the blood) are high.\n   - Hemoglobin (a protein in red blood cells) is low, suggesting possible iron deficiency.\n   - Thyroid hormone (TSH) is slightly high, meaning the thyroid may not be working well.\n   - Vitamin D and B12 levels are low.\n\n4. **Treatment Plan:**\n   - **Medicines:**\n     - Metformin (for blood sugar control).\n     - Atorvastatin (to lower cholesterol).\n     - Iron pills (to help with low iron).\n     - Vitamin D supplement.\n   - **Lifestyle Changes:**\n     - Eat healthier and exercise more.\n   - **Follow-Up:**\n     - Return in 6 weeks to check progress.\n     - If blood pressure stays high, another medicine may be added.\n     - More blood tests in 8 weeks to see if treatments are working.",
+      "comments": "",
+      "session_id": "6c9521a2-4fac-4a89-8122-e3d094a9aa9e"
+    },
+    {
+      "id": 11,
+      "timestamp": "2026-03-16T20:25:44.017630",
+      "feedback_type": "summary",
+      "rating": "thumbs_down",
+      "query": "Summary at 8th-grade level",
+      "response": "**Summary of Priya Verma’s Medical Report**\n\n1. **Main Medical Issues:**\n   - **Prediabetes** (blood sugar is higher than normal but not yet diabetes).\n   - **High cholesterol and fats in the blood** (dyslipidemia).\n   - **Possible low iron** (anemia, which can cause tiredness).\n   - **Mild underactive thyroid** (subclinical hypothyroidism).\n\n2. **Tests Done:**\n   - Blood tests for sugar, cholesterol, iron, vitamins, and thyroid function.\n   - Blood pressure check.\n   - Tests for kidney and liver health.\n\n3. **Findings:**\n   - Blood sugar is high but not yet diabetes (HbA1c 6.2%).\n   - Cholesterol and triglycerides (a type of fat in the blood) are high.\n   - Hemoglobin (a protein in red blood cells) is low, suggesting possible iron deficiency.\n   - Thyroid hormone (TSH) is slightly high, meaning the thyroid may not be working well.\n   - Vitamin D and B12 levels are low.\n\n4. **Treatment Plan:**\n   - **Medicines:**\n     - Metformin (for blood sugar control).\n     - Atorvastatin (to lower cholesterol).\n     - Iron pills (to help with low iron).\n     - Vitamin D supplement.\n   - **Lifestyle Changes:**\n     - Eat healthier and exercise more.\n   - **Follow-Up:**\n     - Return in 6 weeks to check progress.\n     - If blood pressure stays high, another medicine may be added.\n     - More blood tests in 8 weeks to see if treatments are working.",
+      "comments": "",
+      "session_id": "6c9521a2-4fac-4a89-8122-e3d094a9aa9e"
+    },
+    {
+      "id": 12,
+      "timestamp": "2026-03-16T20:47:19.846619",
+      "feedback_type": "summary",
+      "rating": "thumbs_down",
+      "query": "Summary at 8th-grade level",
+      "response": "**Summary of Sarah Johnson’s Medical Report:**\n\n1. **Main Medical Issues:**\n   Sarah Johnson, a 72-year-old woman, is in the hospital for **pneumonia** (a lung infection) and **respiratory distress** (trouble breathing). She also has other health problems like **COPD** (a lung disease), **high blood pressure**, and **diabetes**.\n\n2. **Tests and Examinations Done:**\n   - **Vital signs** (like temperature, heart rate, and blood pressure) were checked.\n   - **Blood tests** were done to measure things like white blood cells (WBC, which fight infection), hemoglobin (a protein in red blood cells), and glucose (blood sugar).\n\n3. **What the Findings Mean:**\n   - Her **temperature is slightly high** (99.2°F), which can happen with an infection.\n   - Her **white blood cell count is high** (12.5), meaning her body is fighting an infection.\n   - Her **blood sugar is a little high** (165), which needs to be watched because she has diabetes.\n   - She is **breathing a little fast** (22 breaths per minute) but is getting better with oxygen support.\n\n4. **Treatment Plan:**\n   - She is getting **medicines** like **albuterol** (to help her breathe), **prednisone** (to reduce swelling), and **antibiotics** (to fight the infection).\n   - She is also taking **medicines for diabetes and high blood pressure**.\n   - Nurses are helping her with **breathing exercises** and **walking** to keep her strong.\n   - They are checking her **blood sugar** often and making sure she is comfortable.\n\nSarah is **improving**, and the doctors are planning for her to go home soon. Her family has been updated on her progress.",
+      "comments": "",
+      "session_id": "813c8e97-cb83-40ad-a2d3-98e18ddbcfb1"
+    }
+  ],
+  "created_at": "2025-07-26T23:09:45.314636",
+  "total_feedback": 12,
+  "last_updated": "2026-03-16T20:47:19.846619"
+}
